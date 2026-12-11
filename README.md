@@ -40,7 +40,7 @@ I use this repository to demonstrate my ability to configure systems, investigat
 
 | Project | Technologies | Focus |
 |---|---|---|
-| Splunk Security Monitoring Lab | Splunk, Windows Event Logs | SIEM & Log Analysis |
+| [Splunk Security Monitoring Lab](siem/) | Splunk, Windows Event Logs | SIEM & Log Analysis |
 
 ## Technical Skills & Tools
 
