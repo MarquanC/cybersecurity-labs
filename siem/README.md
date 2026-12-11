@@ -143,7 +143,24 @@ The following screenshots document the lab configuration, log ingestion, and sec
 This project provided practical experience working with centralized security monitoring and Windows authentication logs.
 
 It strengthened my understanding of how SOC analysts use SIEM platforms to identify suspicious authentication behavior, investigate security events, and analyze patterns that may indicate malicious activity.
+## Detection Engineering & Investigation Findings
 
+This project involved analyzing Windows Security Event Logs in Splunk to identify authentication activity and investigate potentially suspicious behavior.
+
+### Detection Scenarios
+
+**1. Successful Authentication (Event ID 4624)**
+- Reviewed successful Windows logon events to establish normal authentication activity.
+- Examined account and logon information to understand how users accessed systems.
+
+**2. Failed Authentication (Event ID 4625)**
+- Analyzed failed logon events to identify unsuccessful authentication attempts.
+- Used event information to investigate potential unauthorized access.
+
+**3. Brute-Force Detection**
+- Investigated repeated failed authentication attempts that could indicate password-guessing activity.
+- Recognized patterns that
+  
 ## Disclaimer
 
 This project was conducted in a controlled home lab environment for educational and professional development purposes. No unauthorized systems or networks were targeted.
