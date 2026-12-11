@@ -95,35 +95,36 @@ The following screenshots document the lab configuration, log ingestion, and sec
 
 ### Splunk Search & Reporting
 
-![Splunk Search and Reporting](../Screenshots/01-splunk-search-reporting.png)
+![Splunk Search and Reporting](screenshots/01-splunk-search-reporting.png)
 
 ### Windows Log Ingestion
 
-![Windows Log Ingestion](../Screenshots/02-windows-log-ingestion.png)
+![Windows Log Ingestion](screenshots/02-windows-log-ingestion.png)
 
 ### Successful Logon – Event ID 4624
 
-![Successful Logon](../Screenshots/03-successful-logon-4624.png)
+![Successful Logon Event 4624](screenshots/03-successful-logon-4624.png)
 
 ### Failed Logon – Event ID 4625
 
-![Failed Logon](../Screenshots/04-failed-logon-4625.png)
+![Failed Logon Event 4625](screenshots/04-failed-logon-4625.png)
 
 ### Brute-Force Detection
 
-![Brute Force Detection](../Screenshots/05-brute-force-detection.png)
+![Brute Force Detection](screenshots/05-brute-force-detection.png)
 
 ### Password Spray Detection
 
-![Password Spray Detection](../Screenshots/06-password-spray-detection.png)
+![Password Spray Detection](screenshots/06-password-spray-detection.png)
 
 ### Password Spray Investigation Timeline
 
-![Password Spray Timeline](../Screenshots/07-password-spray-timeline.png)
+
+![Password Spray Timeline](screenshots/07-password-spray-timeline.png)
 
 ### Authentication Event Correlation
 
-![Authentication Correlation](../Screenshots/08-authentication-correlation.png)
+![Authentication Correlation](screenshots/08-authentication-correlation.png)
 
 ## Skills Demonstrated
 
